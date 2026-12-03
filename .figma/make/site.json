@@ -1,0 +1,10 @@
+{
+  "description": "Explore the hero-themed menu, calculate discounted orders, discover collectible toy gifts, and request party quotes from a snack bar in São José, SC.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

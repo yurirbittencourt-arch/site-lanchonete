@@ -1,5 +1,3 @@
-Link do site via vercel: https://site-lanchonete-kappa.vercel.app
-
 # 🍔 Site da Lanchonete Sabor da Ilha
 
 Projeto desenvolvido para a prática SAEP do curso Técnico em Informática para Internet (SENAI Florianópolis). O site foi criado para a **Lanchonete Sabor da Ilha**, de São José, com tema de histórias em quadrinhos e super-heróis, permitindo que os clientes vejam o cardápio no celular, calculem o valor do pedido e peçam orçamento para festas.
